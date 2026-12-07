@@ -1,4 +1,5 @@
 import React, { useEffect, useRef } from "react";
+import { Link } from "react-router-dom";
 import "./About.css";
 import about1 from "../assets/about1.jpg";
 import whyus from "../assets/whyus.jpg";
@@ -39,8 +40,8 @@ const About = () => {
       <section className="about-us-split">
         {/* Left Column: Text Content */}
         <div className="about-left" ref={aboutTextRef}>
-          <h2 className="about-title">About Us</h2>
-          <h3 className="about-subtitles">Our Alphadent Dental Clinic</h3>
+          <h2 className="about-title">About alphadent</h2>
+          <p className="about-subtitles">Our Alphadent Dental Clinic</p>
           <p className="about-description">
             Alphadent is dedicated to providing top-quality dental care in a friendly
             and comfortable environment. Our experienced team of dentists and staff
@@ -49,19 +50,20 @@ const About = () => {
             procedures, tailored to meet your individual needs. At Alphadent, your
             oral health is our priority.
           </p>
-          <button className="learn-more-btn">LEARN MORE</button>
+          <Link to="/about" className="learn-more-btn">LEARN MORE</Link>
         </div>
 
         {/* Right Column: Image */}
         <div className="about-right" ref={aboutImageRef}>
-          <img src={about1} alt="Smiling Child" className="about-image" />
+          <img src={about1} alt="Child smiling during a visit at Alpha Dent Dental Clinic in Nizampet" className="about-image" loading="lazy" />
         </div>
       </section>
 
       {/* Why Choose Alphadent Section */}
       <section className="why-choose-section" ref={whyChooseSectionRef}>
         <div className="why-choose-content">
-          <h2 className="why-choose-title">Why Choose Alphadent for Your Smile Transformation?</h2>
+          <h2 className="why-choose-title">Why choose alphadent</h2>
+          <p className="why-choose-lead">For your smile transformation, with expert care in Nizampet.</p>
           <ul className="why-choose-list">
             <li>Cutting-edge technology for precise, efficient treatment</li>
             <li>Luxury boutique experience in a meticulously designed space</li>
@@ -70,11 +72,10 @@ const About = () => {
           </ul>
         </div>
         <div className="why-choose-image-container">
-          <img src={whyus} alt="Smile Transformation" className="why-choose-image" />
+          <img src={whyus} alt="Smile transformation at Alpha Dent Dental Clinic in Nizampet" className="why-choose-image" loading="lazy" />
         </div>
       </section>
          <section className="features-section">
-        <h2 className="features-title"></h2>
         <div className="features-cards">
           <div className="feature-card">
             <span className="feature-icon">😊</span>

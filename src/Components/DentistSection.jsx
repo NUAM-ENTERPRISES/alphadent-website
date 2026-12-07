@@ -44,7 +44,8 @@ const DentistSection = () => {
           <div className="moving-image-wrapper">
           <img
             src={sudeepthi_420x630}
-            alt="Dr Sudeepthi"
+            alt="Dr Sudeepthi, dentist at Alpha Dent Dental Clinic in Nizampet"
+            loading="lazy"
             className="moving-image"
           />
           </div>

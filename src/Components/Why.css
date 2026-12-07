@@ -120,9 +120,10 @@
   transition: transform 0.4s ease;
 }
 
-.overlay h1 {
+.overlay h3 {
   font-size: 32px;
   font-weight: 600;
+  margin-top: 0;
   margin-bottom: 268px;
   text-shadow: rgba(0, 0, 0, 0.5) 2px 2px 4px;
   transition: color 0.3s;
@@ -200,7 +201,7 @@
     animation: scroll-left 180s linear infinite; /* Faster on mobile */
   }
 
-  .overlay h1 {
+  .overlay h3 {
     font-size: 1.4rem;
     margin-bottom: 220px;
   }

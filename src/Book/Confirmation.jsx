@@ -23,7 +23,7 @@ const Confirmation = () => {
 
   return (
     <div className="book-appointment-container">
-      <h2>Booking Confirmation</h2>
+      <h1>Booking Confirmation</h1>
       {bookingDetails ? (
         <div className="booking-summary">
           <h3>Appointment Details</h3>

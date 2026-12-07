@@ -39,6 +39,11 @@
   color: #444;
 }
 
+.about-card a {
+  color: #035c5c;
+  font-weight: 600;
+}
+
 /* Animations */
 @keyframes fadeSlideIn {
   from {

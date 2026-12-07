@@ -10,11 +10,12 @@ import Land from './Contactland/Land';
 import BookLand from './BookLand/BookLand';
 import Confirmation from './Book/Confirmation';
 import Sland from './Sland/Sland';
-import ServiceLand from './ServiceLand/Spage';
+import Seo from './seo/Seo';
 
 function App() {
   return (
     <Router>
+      <Seo />
       <Head />
       <Routes>
         <Route path="/" element={<LandingPages />} />
@@ -24,7 +25,6 @@ function App() {
         <Route path="/book-appointment" element={<BookLand />} />
         <Route path="/confirmation" element={<Confirmation />} />
         <Route path="/service/details/:serviceTitle" element={<Sland />} />
-        <Route path="/services" element={<ServiceLand />} />  {/* ✅ Shows all service cards */}
         <Route path="/services" element={<Spage />} />
       </Routes>
       <Footer />

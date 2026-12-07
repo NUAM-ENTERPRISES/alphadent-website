@@ -17,17 +17,17 @@ const Gallery = () => {
   const intervalRef = useRef(null);
 
   const cards = useMemo(() => [
-    { image: aligners, alt: 'Gallery Image 1' },
-    { image: healthreview, alt: 'Gallery Image 2' },
-    { image: implants, alt: 'Gallery Image 3' },
-    { image: general, alt: 'Gallery Image 4' },
-    { image: cosmetic, alt: 'Gallery Image 5' },
-    { image: pedia, alt: 'Gallery Image 6' },
-    { image: surgery, alt: 'Gallery Image 7' },
-    { image: whitening, alt: 'Gallery Image 8' },
-    { image: lasers, alt: 'Gallery Image 9' },
-    { image: rehab, alt: 'Gallery Image 10' },
-    { image: rootcanal, alt: 'Gallery Image 11' },
+    { image: aligners, alt: 'Clear aligners at Alpha Dent Dental Clinic in Nizampet' },
+    { image: healthreview, alt: 'Dental checkup at Alpha Dent Dental Clinic in Nizampet' },
+    { image: implants, alt: 'Dental implants at Alpha Dent Dental Clinic in Nizampet' },
+    { image: general, alt: 'General dentistry at Alpha Dent Dental Clinic in Nizampet' },
+    { image: cosmetic, alt: 'Cosmetic dentistry smile makeover at Alpha Dent' },
+    { image: pedia, alt: 'Pediatric dentistry for children at Alpha Dent' },
+    { image: surgery, alt: 'Oral surgery care at Alpha Dent Dental Clinic' },
+    { image: whitening, alt: 'Teeth whitening at Alpha Dent Dental Clinic in Nizampet' },
+    { image: lasers, alt: 'Laser dentistry at Alpha Dent in Hyderabad' },
+    { image: rehab, alt: 'Full mouth rehabilitation at Alpha Dent Dental Clinic' },
+    { image: rootcanal, alt: 'Root canal treatment at Alpha Dent Dental Clinic in Nizampet' },
     // { image: img12, alt: 'Gallery Image 12' },
   ], []);
 
@@ -75,7 +75,7 @@ const Gallery = () => {
         <div className="gallery-track" ref={galleryRef}>
           {cards.map((card, index) => (
             <div className="gallery-card" key={index}>
-              <img src={card.image} alt={card.alt} className="gallery-image" />
+              <img src={card.image} alt={card.alt} className="gallery-image" loading="lazy" />
             </div>
           ))}
         </div>

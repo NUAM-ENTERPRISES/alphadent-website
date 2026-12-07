@@ -1,7 +1,7 @@
 import React, { useState, useEffect,useRef } from "react";
 import './Faq.css';
 
-const faqData = {
+export const faqData = {
   "Dental Health Review": [
     {
       question: "WHAT IS A DENTAL HEALTH REVIEW?",

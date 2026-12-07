@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { Link } from "react-router-dom";
 import "./AboutUs.css";
 
 const AboutUs = () => {
@@ -8,8 +9,8 @@ const AboutUs = () => {
     }, []);
   return (
     <section className="about-wrapper" id="about">
-      <h4 className="about-subtitle">About us</h4>
-      <h1 className="about-title">Welcome to Alphadent Multispeciality Dental Care</h1>
+      <p className="about-subtitle">About us</p>
+      <h2 className="about-title">Welcome to Alphadent Multispeciality Dental Care</h2>
 
       <div className="about-card">
         <p>
@@ -34,8 +35,15 @@ const AboutUs = () => {
           Widely regarded as one of the best dental clinics in Hyderabad, our Dental Clinic is committed to cutting-edge technology and digital advancements in dental care. By leveraging high-tech equipment, the clinic not only enhances operational efficiency but also upholds the highest standards of clinical dentistry. We meticulously plan and execute 100% digital treatment protocols, delivering exceptional clinical results that promote overall well-being and long-term dental health.
         </p>
         <p>
-          
-More than just a dental clinic, Alphadent is an experience that redefines what you might expect from a trip to the dentist. It's where technology meets compassion to deliver an outstanding dental experience. Located in Hyderabad, the Alphadent dental care is an ideal destination for anyone seeking world-class dental care in a comfortable, stress-free environment. Choose Alphadent for your oral health needs and experience the difference that exceptional care can make.
+          More than just a dental clinic, Alphadent is an experience that redefines what you might expect from a trip to the dentist. It's where technology meets compassion to deliver an outstanding dental experience. Located in Hyderabad, the Alphadent dental care is an ideal destination for anyone seeking world-class dental care in a comfortable, stress-free environment. Choose Alphadent for your oral health needs and experience the difference that exceptional care can make.
+        </p>
+        <p>
+          Explore{' '}
+          <Link to="/service/details/Dental%20Implants">dental implants in Nizampet</Link>,{' '}
+          <Link to="/service/details/Painless%20root%20canal%20treatment">root canal treatment</Link>,{' '}
+          <Link to="/service/details/Teeth%20whitening">teeth whitening</Link>,{' '}
+          <Link to="/service/details/Aligner%20(Invisalign%20Provider)">clear aligners</Link> and{' '}
+          <Link to="/services">all dental services</Link>.
         </p>
       </div>
     </section>

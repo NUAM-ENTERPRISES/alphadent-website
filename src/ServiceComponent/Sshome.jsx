@@ -33,43 +33,24 @@ const Sshome = () => {
     <div className="main-content" id='hero'>
       {/* Shared content for all slides */}
       <div className="shared-content">
-        <h1>Alphadent</h1>
-        <h2>Our Services</h2>
+        <p className="brand-mark">Alphadent</p>
+        <h1>Our dental services</h1>
       </div>
 
-      {/* Slide container */}
       <div className="slide-container">
-        {/* Slide 1 */}
-        <div className="slide" style={{ transform: `translateX(${(0 - (slideIndex - 1)) * 100}%)` }}>
-          <video autoPlay muted loop>
-            <source src={video1} type="video/mp4" />
-            Your browser does not support the video tag.
-          </video>
-        </div>
-
-        {/* Slide 2 */}
-        <div className="slide" style={{ transform: `translateX(${(1 - (slideIndex - 1)) * 100}%)` }}>
-          <video autoPlay muted loop>
-            <source src={video5} type="video/mp4" />
-            Your browser does not support the video tag.
-          </video>
-        </div>
-
-        {/* Slide 3 */}
-        <div className="slide" style={{ transform: `translateX(${(2 - (slideIndex - 1)) * 100}%)` }}>
-          <video autoPlay muted loop>
-            <source src={video3} type="video/mp4" />
-            Your browser does not support the video tag.
-          </video>
-        </div>
-
-        {/* Slide 4 */}
-        <div className="slide" style={{ transform: `translateX(${(3 - (slideIndex - 1)) * 100}%)` }}>
-          <video autoPlay muted loop>
-            <source src={video4} type="video/mp4" />
-            Your browser does not support the video tag.
-          </video>
-        </div>
+        {[video1, video5, video3, video4].map((src, index) => (
+          <div
+            key={index}
+            className="slide"
+            style={{ transform: `translateX(${(index - (slideIndex - 1)) * 100}%)` }}
+          >
+            {slideIndex === index + 1 && (
+              <video autoPlay muted loop playsInline preload="metadata" aria-hidden="true">
+                <source src={src} type="video/mp4" />
+              </video>
+            )}
+          </div>
+        ))}
       </div>
 
       {/* Navigation dots (bottom center) */}

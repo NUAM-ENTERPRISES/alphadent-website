@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import './Header.css';
-import { FaFacebookF, FaLinkedinIn, FaInstagram,FaGoogle } from 'react-icons/fa';
+import { FaInstagram, FaGoogle } from 'react-icons/fa';
 import logo from '../assets/app_icon.png';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 
@@ -60,16 +60,14 @@ const Head = () => {
           </p>
         </div>
         <div className="social-icons">
-          <a href="https://www.instagram.com/thealphadent/"><FaFacebookF /></a>
-          <a href="https://www.instagram.com/thealphadent/"><FaInstagram /></a>
-          <a href="#"><FaLinkedinIn /></a>
-          <a href="https://maps.app.goo.gl/RLQ7GgoimpFpBFE78"><FaGoogle /></a>
+          <a href="https://www.instagram.com/thealphadent/" target="_blank" rel="noopener noreferrer" aria-label="Alpha Dent on Instagram"><FaInstagram /></a>
+          <a href="https://maps.app.goo.gl/RLQ7GgoimpFpBFE78" target="_blank" rel="noopener noreferrer" aria-label="Alpha Dent on Google Maps"><FaGoogle /></a>
         </div>
       </div>
 
       <div className="nav">
         <div className="logo-wrapper">
-         <img src={logo} alt="Alphadent Logo" className="logo" />
+         <img src={logo} alt="Alpha Dent Dental Clinic logo" className="logo" />
         <span className="logo-text">Alphadent</span>
         </div>
         
@@ -85,7 +83,7 @@ const Head = () => {
         </div>
 
         <div className={`nav-links ${menuOpen ? 'active' : ''}`}>
-          <img src={logo} alt="Alphadent Mobile Logo" className="mobile-logo" />
+          <img src={logo} alt="Alpha Dent Dental Clinic logo" className="mobile-logo" />
           <div className="nav-links-center">
             <a href="#hero" onClick={handleHomeClick}>Home</a>
             <Link to="/about" onClick={() => setMenuOpen(false)}>About Us</Link>

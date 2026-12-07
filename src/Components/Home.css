@@ -38,14 +38,17 @@
     padding-top: 120px; /* Adjusted for nav bar height */
 }
 
-.slide-content h1 {
-    font-size: 4em;
-    margin: 10px 0;
+.slide-content .hero-title {
+    font-size: clamp(1.7rem, 4vw, 3.2rem);
+    line-height: 1.15;
+    font-weight: 700;
+    max-width: 16ch;
+    margin: 10px auto;
     transform: translateX(-100%);
     animation: slideIn 1.5s ease-out forwards 0.2s;
 }
 
-.slide-content p {
+.slide-content .hero-subtitle {
     font-size: 1.5em;
     margin: 10px 0;
     transform: translateX(-100%);
@@ -182,10 +185,10 @@
         opacity: 1 !important; /* Ensure visibility */
         z-index: 4 !important; /* Ensure above video and content */
     }
-    .slide-content h1 {
-        font-size: 2em; /* Reduced for mobile */
+    .slide-content .hero-title {
+        font-size: clamp(1.45rem, 6vw, 2rem);
     }
-    .slide-content p {
+    .slide-content .hero-subtitle {
         font-size: 1em; /* Reduced for mobile */
     }
     .btn-container {
@@ -217,10 +220,10 @@
 
 /* Desktop-specific adjustments to match the image */
 @media (min-width: 769px) {
-    .slide-content h1 {
-        font-size: 4.5em; /* Slightly larger to match desktop image */
+    .slide-content .hero-title {
+        font-size: clamp(2rem, 4vw, 3.4rem);
     }
-    .slide-content p {
+    .slide-content .hero-subtitle {
         font-size: 1.8em; /* Adjusted to match desktop image */
     }
     .btn {

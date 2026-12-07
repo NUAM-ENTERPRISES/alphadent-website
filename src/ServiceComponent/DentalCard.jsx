@@ -37,21 +37,21 @@ const DentalCard = () => {
       groupTitle: 'General & Preventive Care',
       coverImage: gp,
       services: services.filter(service =>
-        ['Dental Health Review', 'Pediatric Dentistry', 'General Dentistry'].includes(service.title)
+        ['dental health review', 'pediatric dentistry', 'general dentistry'].includes(service.title.toLowerCase())
       )
     },
     {
       groupTitle: 'Restorative Dentistry',
       coverImage: rest, // Add a real image if available
       services: services.filter(service =>
-        ['Painless Root Canal Treatment', 'Dental Implants', 'Full Mouth Rehabilitation','Crowns and Bridges'].includes(service.title)
+        ['painless root canal treatment', 'dental implants', 'full mouth rehabilitation', 'crowns and bridges'].includes(service.title.toLowerCase())
       )
     },
     {
       groupTitle: 'Cosmetic & Orthodontics',
       coverImage: cos, // Add a real image if available
       services: services.filter(service =>
-        ['Aligner (Invisalign Provider)', 'Cosmetic and Smile makeover', 'Teeth Whitening'].includes(service.title)
+        ['aligner (invisalign provider)', 'cosmetic and smile makeover', 'teeth whitening'].includes(service.title.toLowerCase())
       )
     },
     {
@@ -91,8 +91,9 @@ const DentalCard = () => {
           >
             <img
               src={group.coverImage || defaultImg}
-              alt={group.groupTitle}
+              alt={`${group.groupTitle} at Alpha Dent Dental Clinic`}
               className="group-card-img"
+              loading="lazy"
             />
             <div className="group-card-overlay">
               <h3 className="group-card-title">{group.groupTitle}</h3>
@@ -119,8 +120,9 @@ const DentalCard = () => {
                     <div className="dentalcard-image">
                       <img
                         src={service.image || defaultImg}
-                        alt={service.title}
+                        alt={`${service.title} at Alpha Dent Dental Clinic in Nizampet`}
                         className="dentalcard-left-img"
+                        loading="lazy"
                       />
                     </div>
                     <div className="dentalcard-text">

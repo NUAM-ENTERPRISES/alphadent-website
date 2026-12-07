@@ -41,7 +41,7 @@
   background-color: #fefefe;
   text-align: left;
 }
-.service-description h3 {
+.service-description h2 {
   color: #035c5c;
   font-weight: 600;
   font-size: 28px;
@@ -162,7 +162,13 @@
   to { opacity: 1; max-height: 500px; }
 }
 
-.faq-item.open .faq-question h4 {
+.faq-question h3 {
+  margin: 0;
+  font-size: inherit;
+  font-weight: 600;
+}
+
+.faq-item.open .faq-question h3 {
   color: #035c5c;
 }
 
@@ -217,4 +223,31 @@
     width: 100%;
     border-radius: 8px;
   }
+}
+
+.breadcrumb,
+.internal-links {
+  padding: 16px 24px 0;
+  text-align: left;
+}
+
+.breadcrumb a,
+.internal-links a {
+  color: #035c5c;
+  font-weight: 600;
+}
+
+.internal-links ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  padding: 0;
+  margin: 12px 0 28px;
+  list-style: none;
+}
+
+.internal-links h2 {
+  color: #035c5c;
+  font-size: 1.4rem;
+  margin-bottom: 0;
 }

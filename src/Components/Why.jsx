@@ -69,8 +69,8 @@ const Why = () => {
 
   return (
     <div>
-      <h4 className="sectionhead">What We Do</h4>
-      <h1 className="section-heading">Our Services</h1>
+      <p className="sectionhead">What We Do</p>
+      <h2 className="section-heading">Our dental services</h2>
 
       <div className="service-slider" id="service" ref={sliderRef}>
         <div className="service-track">
@@ -85,9 +85,9 @@ const Why = () => {
                 if (e.key === 'Enter') handleServiceClick(service);
               }}
             >
-              <img src={service.image} alt={service.title} className="card-image" />
+              <img src={service.image} alt={`${service.title} at Alpha Dent Dental Clinic in Nizampet`} className="card-image" loading="lazy" />
               <div className="overlay">
-                <h1>{service.title}</h1>
+                <h3>{service.title}</h3>
                 <p>{service.description}</p>
 
                 <span

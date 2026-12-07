@@ -32,69 +32,36 @@ const Home = () => {
 
   return (
     <div className="main-content" id='hero'>
-      {/* Slide 1 */}
-      <div className="slide" style={{ transform: `translateX(${(0 - (slideIndex - 1)) * 100}%)` }}>
-        <video autoPlay muted loop>
-          <source src={video1} type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
-        <div className="slide-content">
-          <h1>Alphadent</h1>
-          <p>Book An Appointment Smile Confident!</p>
-          <div className="btn-container">
-            <Link to="/book-appointment" className="btn book-appointment">BOOK APPOINTMENT +</Link>
-            <a href="/about" className="btn read-more">READ MORE +</a>
+      {[
+        { src: video1, label: 'Alpha Dent clinic reception' },
+        { src: video5, label: 'Dental care at Alpha Dent' },
+        { src: video3, label: 'Smile treatment at Alpha Dent' },
+        { src: video4, label: 'Patient care at Alpha Dent Nizampet' },
+      ].map((slide, index) => (
+        <div
+          key={slide.label}
+          className="slide"
+          style={{ transform: `translateX(${(index - (slideIndex - 1)) * 100}%)` }}
+        >
+          {slideIndex === index + 1 && (
+            <video autoPlay muted loop playsInline preload="metadata" aria-label={slide.label}>
+              <source src={slide.src} type="video/mp4" />
+            </video>
+          )}
+          <div className="slide-content">
+            {index === 0 ? (
+              <h1 className="hero-title">Dental clinic in Nizampet, Hyderabad</h1>
+            ) : (
+              <p className="hero-title" aria-hidden="true">Dental clinic in Nizampet, Hyderabad</p>
+            )}
+            <p className="hero-subtitle">Book An Appointment Smile Confident!</p>
+            <div className="btn-container">
+              <Link to="/book-appointment" className="btn book-appointment">BOOK APPOINTMENT +</Link>
+              <Link to="/about" className="btn read-more">READ MORE +</Link>
+            </div>
           </div>
         </div>
-      </div>
-
-      {/* Slide 2 */}
-      <div className="slide" style={{ transform: `translateX(${(1 - (slideIndex - 1)) * 100}%)` }}>
-        <video autoPlay muted loop>
-          <source src={video5} type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
-        <div className="slide-content">
-          <h1>Alphadent</h1>
-          <p>Book An Appointment Smile Confident!</p>
-          <div className="btn-container">
-        <Link to="/book-appointment" className="btn book-appointment">BOOK APPOINTMENT +</Link>
-            <a href="/about" className="btn read-more">READ MORE +</a>
-          </div>
-        </div>
-      </div>
-
-      {/* Slide 3 */}
-      <div className="slide" style={{ transform: `translateX(${(2 - (slideIndex - 1)) * 100}%)` }}>
-        <video autoPlay muted loop>
-          <source src={video3} type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
-        <div className="slide-content">
-          <h1>Alphadent</h1>
-          <p>Book An Appointment Smile Confident!</p>
-          <div className="btn-container">
-            <Link to="/book-appointment" className="btn book-appointment">BOOK APPOINTMENT +</Link>
-            <a href="/about" className="btn read-more">READ MORE +</a>
-          </div>
-        </div>
-      </div>
-
-      {/* Slide 4 */}
-      <div className="slide" style={{ transform: `translateX(${(3 - (slideIndex - 1)) * 100}%)` }}>
-        <video autoPlay muted loop>
-          <source src={video4} type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
-        <div className="slide-content">
-          <h1>Alphadent</h1>
-          <p>Book An Appointment Smile Confident!</p>
-          <div className="btn-container">
-            <Link to="/book-appointment" className="btn book-appointment">BOOK APPOINTMENT +</Link>
-            <a href="/about" className="btn read-more">READ MORE +</a>
-          </div>
-        </div>
-      </div>
+      ))}
 
       {/* Navigation dots (bottom center) */}
       <div className="nav-btns bottom-center">

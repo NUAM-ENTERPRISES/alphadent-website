@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { FaFacebook, FaInstagram, FaLinkedin, FaMapMarkerAlt, FaPhone, FaEnvelope,FaGoogle } from 'react-icons/fa';
+import { FaInstagram, FaMapMarkerAlt, FaPhone, FaEnvelope, FaGoogle } from 'react-icons/fa';
 import logo from '../assets/app_icon.png';
 import './Footer.css';
 
@@ -9,7 +9,7 @@ const Footer = () => {
     <footer className="footer-container">
       <div className="footer-content">
         <div className="footer-left">
-          <img src={logo} alt="Dental Clinic Logo" className="footer-logo" />
+          <img src={logo} alt="Alpha Dent Dental Clinic logo" className="footer-logo" />
            <span className="logotext" >Alphadent</span>
           <div className="contact-info">
             <p>
@@ -20,7 +20,7 @@ const Footer = () => {
               <br />
               Beside kayur vysya bank, Nizampet village 500090
             </p>
-            <p><FaPhone className="contact-icon" /> Call Us: <a href="tel:+1234567890">9088 708 870</a></p>
+            <p><FaPhone className="contact-icon" /> Call Us: <a href="tel:+919088708870">9088 708 870</a></p>
             <p><FaEnvelope className="contact-icon" /> Email: <a href="mailto:info@dentalclinic.com">info@alphadent.com</a></p>
           </div>
         </div>
@@ -28,16 +28,18 @@ const Footer = () => {
         <div className="footer-center">
           <h3 className="footer-title">Our Services</h3>
           <ul className="service-list">
-            <li><Link to="/service/details/Dental Health Review">Dental Health Review</Link></li>
-            <li><Link to="/service/details/Dental Implants">Dental Implants</Link></li>
-            <li><Link to="/service/details/Cosmetic and Smile makeover">Cosmetic and Smile Makeover</Link></li>
-            <li><Link to="/service/details/Aligner (Invisalign Provider)">Aligners (Invisalign Provider)</Link></li>
-            <li><Link to="/service/details/Pediatric Dentistry">Pediatric Dentistry</Link></li>
-            <li><Link to="/service/details/General Dentistry">General Dentistry</Link></li>
-            <li><Link to="/service/details/Oral Surgery">Oral Surgeries</Link></li>
-            <li><Link to="/service/details/Teeth whitening">Teeth Whitening</Link></li>
-            <li><Link to="/service/details/Laser">Lasers</Link></li>
-            <li><Link to="/service/details/Full Mouth Rehabilitation">Full Mouth Rehabilitation</Link></li>
+            <li><Link to="/service/details/Dental%20Health%20Review">Dental Health Review</Link></li>
+            <li><Link to="/service/details/Dental%20Implants">Dental Implants</Link></li>
+            <li><Link to="/service/details/General%20Dentistry">General Dentistry</Link></li>
+            <li><Link to="/service/details/Cosmetic%20and%20Smile%20makeover">Cosmetic Dentistry</Link></li>
+            <li><Link to="/service/details/Oral%20Surgery">Oral Surgery</Link></li>
+            <li><Link to="/service/details/Aligner%20(Invisalign%20Provider)">Clear Aligners</Link></li>
+            <li><Link to="/service/details/Pediatric%20Dentistry">Pediatric Dentistry</Link></li>
+            <li><Link to="/service/details/Teeth%20whitening">Teeth Whitening</Link></li>
+            <li><Link to="/service/details/Laser">Laser Dentistry</Link></li>
+            <li><Link to="/service/details/Full%20Mouth%20Rehabilitation">Full Mouth Rehabilitation</Link></li>
+            <li><Link to="/service/details/Painless%20root%20canal%20treatment">Root Canal Treatment</Link></li>
+            <li><Link to="/service/details/Crowns%20and%20Bridges">Crowns and Bridges</Link></li>
           </ul>
         </div>
 
@@ -49,13 +51,12 @@ const Footer = () => {
             <li><Link to="/services">Services</Link></li>
             <li><Link to="/faqs">FAQ</Link></li>
             <li><Link to="/contact">Contact</Link></li>
+            <li><Link to="/book-appointment">Book Appointment</Link></li>
           </ul>
           <h3 className="footer-title">Follow Us</h3>
           <div className="social-icons">
-              <a href="#"><FaFacebook /></a>
-              <a href="https://www.instagram.com/thealphadent/"><FaInstagram /></a>
-              <a href="#"><FaLinkedin /></a>
-              <a href="https://maps.app.goo.gl/RLQ7GgoimpFpBFE78"><FaGoogle /></a>
+              <a href="https://www.instagram.com/thealphadent/" target="_blank" rel="noopener noreferrer" aria-label="Alpha Dent on Instagram"><FaInstagram /></a>
+              <a href="https://maps.app.goo.gl/RLQ7GgoimpFpBFE78" target="_blank" rel="noopener noreferrer" aria-label="Alpha Dent on Google Maps"><FaGoogle /></a>
           </div>
         </div>
       </div>
